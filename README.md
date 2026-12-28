@@ -46,7 +46,7 @@ The Athena landing page introduces the platform and its purpose while
 providing quick access to the main features.
 
 <p align="center">
-  <img src="hamrahdars.jpg" alt="Athena Landing Page" width="900">
+  <img src="HamrahDars/hamrahdars.jpg" alt="Athena Landing Page" width="900">
 </p>
 
 ---
