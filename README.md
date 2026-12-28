@@ -57,7 +57,7 @@ The main workspace brings different productivity and study tools together
 in a single environment.
 
 <p align="center">
-  <img src="" alt="Athena Student Workspace" width="900">
+  <img src="HamrahDars/hamrahdars.jpg" alt="Athena Student Workspace" width="900">
 </p>
 
 ---
